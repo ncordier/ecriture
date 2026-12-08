@@ -1,3 +1,8 @@
+---
+layout: page
+title: "Bigre (2003)"
+permalink: /bigre/
+---
 # Bigre (2003)
 
 

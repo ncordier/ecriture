@@ -1,3 +1,7 @@
+---
+layout: home
+title: Ecriture
+---
 # Ecriture
 
 Recueil de textes d’écriture personnelle — nouvelles et chroniques — écrits en français. Les résumés ci-dessous sont volontairement sobres et ne dévoilent aucune fin.

@@ -1,3 +1,8 @@
+---
+layout: page
+title: "L’existence sans éclat de Gaétan Blanc (2010)"
+permalink: /gaetan-blanc/
+---
 # L'existence sans éclat de Gaétan Blanc (2010)
 
 
