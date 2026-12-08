@@ -3,8 +3,6 @@ layout: page
 title: "TS3 : la fin d’un cycle (2004)"
 permalink: /ts3/
 ---
-# TS3 : la fin d'un cycle (2004)
-
 
 « Nico ! » chuchota Pierre, en me tapotant le dos.
 - Quoi ?

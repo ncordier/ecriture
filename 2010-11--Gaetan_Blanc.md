@@ -3,8 +3,6 @@ layout: page
 title: "L’existence sans éclat de Gaétan Blanc (2010)"
 permalink: /gaetan-blanc/
 ---
-# L'existence sans éclat de Gaétan Blanc (2010)
-
 
 Gaétan Blanc broyait du noir. Il était connu dans le quartier pour une per- sonne neurasthénique. Oh, personne n'essayait de lui faire du mal, de lui causer du tort, car il était réputé pour être un homme fragile. « Oh Gaétan », disait-on, « il ne faut pas le déranger en ce moment, il fait sa sieste », comme tous les jours vers quinze heures dans son petit appartement près du Sacré-Coeur. Il aimait cette église, il était ravi d'avoir trouvé un petit appartement, un petit F2, il ne pouvait pas faire plus. Gaétan Blanc vivait de ses rentes. Le travail, il n'avait jamais connu vraiment ça. Il avait été adulé par sa mère, et non pas détesté par son père, mais celui-ci lui manquait trop souvent de respect quand il était petit.
 
