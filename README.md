@@ -25,4 +25,4 @@ README.md
 2010-11--Gaetan_Blanc.md
 ```
 
-Ils sont nommés `AAAA-MM--titre.md` d’après la date d’écriture ; `2004-06--Metro.md` prend celle de son premier billet (23/06/2004), les chroniques s’étalant jusqu’au 25/07/2005.
+Ils sont nommés `AAAA[-MM]--titre.md` d’après la date d’écriture ; le mois est omis pour `2003--Bigre.md`. `2004-06--Metro.md` prend celle de son premier billet (23/06/2004), les chroniques s’étalant jusqu’au 25/07/2005.
