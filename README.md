@@ -8,7 +8,7 @@ Recueil de textes d’écriture personnelle — nouvelles et chroniques — écr
 
 ## Sommaire
 
-- [Bigre (2003)](https://ncordier.github.io/ecriture/bigre/) — nouvelle policière : les débuts d’un détective privé amateur à Paris.
+- [Bigre (2003, extrait)](https://ncordier.github.io/ecriture/bigre/) — extrait d’une nouvelle policière : les débuts d’un détective privé amateur à Paris.
 - [TS3 : la fin d’un cycle (avril 2004)](https://ncordier.github.io/ecriture/ts3/) — nouvelle humoristique : une journée de cours mouvementée au lycée Charlemagne.
 - [Billets d’humeur envoyés à Métro (2004-2005)](https://ncordier.github.io/ecriture/metro/) — quatorze chroniques d’actualité (sport, politique, société) parues dans le journal *Métro*.
 - [L’existence sans éclat de Gaétan Blanc (novembre 2010)](https://ncordier.github.io/ecriture/gaetan-blanc/) — nouvelle : portrait d’un homme fragile.

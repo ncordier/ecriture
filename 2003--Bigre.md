@@ -1,7 +1,7 @@
 ---
 layout: page
-title: "Bigre (2003)"
-description: "Nouvelle policière : les débuts d’un détective privé amateur à Paris."
+title: "Bigre (2003) — extrait"
+description: "Extrait d’une nouvelle policière : les débuts d’un détective privé amateur à Paris."
 permalink: /bigre/
 ---
 
