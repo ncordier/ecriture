@@ -6,12 +6,16 @@ permalink: /
 
 Recueil de textes d’écriture personnelle — nouvelles et chroniques — écrits en français. Les résumés ci-dessous sont volontairement sobres et ne dévoilent aucune fin.
 
+## Droits de reproduction
+
+Les textes de ce recueil ne peuvent être reproduits ou réutilisés, intégralement ou partiellement, sans l’autorisation de leur auteur.
+
 ## Sommaire
 
-- [Bigre (2003, extrait)](https://ncordier.github.io/ecriture/bigre/) — extrait d’une nouvelle policière : les débuts d’un détective privé amateur à Paris.
-- [TS3 : la fin d’un cycle (avril 2004)](https://ncordier.github.io/ecriture/ts3/) — nouvelle humoristique : une journée de cours mouvementée au lycée Charlemagne.
-- [Billets d’humeur envoyés à Métro (2004-2005)](https://ncordier.github.io/ecriture/metro/) — quatorze chroniques d’actualité (sport, politique, société) parues dans le journal *Métro*.
-- [L’existence sans éclat de Gaétan Blanc (novembre 2010)](https://ncordier.github.io/ecriture/gaetan-blanc/) — nouvelle : portrait d’un homme fragile.
+- [Bigre (2003, extrait)]({{ '/bigre/' | relative_url }}) — extrait d’une nouvelle policière : les débuts d’un détective privé amateur à Paris.
+- [TS3 : la fin d’un cycle (avril 2004)]({{ '/ts3/' | relative_url }}) — nouvelle humoristique : une journée de cours mouvementée au lycée Charlemagne.
+- [Billets d’humeur envoyés à Métro (2004-2005)]({{ '/metro/' | relative_url }}) — quatorze chroniques d’actualité (sport, politique, société) parues dans le journal *Métro*.
+- [L’existence sans éclat de Gaétan Blanc (novembre 2010)]({{ '/gaetan-blanc/' | relative_url }}) — nouvelle : portrait d’un homme fragile.
 
 ## Organisation
 
